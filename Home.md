@@ -6,7 +6,7 @@ Our expertise in this area is vast – from dry fruits, cakes, muffins and pastr
 How we ensure food safety 
 •	The quality and safety of our products is our top Priority
 •	We follow rigorous procurement to ensure we select safe, high quality & healthy raw materials. 
-•	Our facility is designed to ensure we prepare our products at high quality with safety standards. This includes Preventing foreign bodies from entering products, Enabling management of allergens and pests including clean and safe water supply air filtration for any materials coming into contact with food, Caring that the material equipment and manufacturing environment are all designed to produce safe products at appropriate temperature
+•	Our facility is designed to ensure we prepare our products at high quality with safety standards. This includes Preventing foreign bodies from entering products, Enabling management of allergens and pests including clean and safe water supply air filtration for any materials coming into contact with food, Caring that the material equipment and manufacturing environment are all designed to produce safe products at appropriate temperature<br><br>
 For more information on our Distributer or wholesale services, please contact care.ind@zayabakes.com or call us +91 995 834 4409
  
 
