@@ -1,0 +1,12 @@
+Zaya Bakers Introduce Varieties of Cookies , Cake and Dry Fruits in the Indian Market
+
+We, at Zaya Bakers & Confectioners , are proud to introduce our product in our health & Food line-up. Our Label   "ZAYA" and our tagline " Sweet Expression". Is leading the way in developing extraordinary products from quality ingredients, getting from diverse industries, Supported by its 5,000 square ft factory ,  corporate and marketing office located in New Delhi. Mr Ravi Aggarwal is started  ZAYA Bakers & Confectioners last year who is  experienced & Well known in food industry. Mr. Raghav Aggarwal is appointed as Director, who is young and dynamic young entrepreneur, finished business management studies from abroad. Now they wants to expand ZAYA Bakers & Confectioners  in PAN India with premium quality at affordable price.  We have launched our products at a very reasonable price so as every customer can enjoy in its daily life. Also ZAYA is gathering quite a positive feedback from the customers, and many of our vendors are fully satisfied with it. Now we are plan setup some outlet in Delhi NCR.
+Our expertise in this area is vast – from dry fruits, cakes, muffins and pastries to cookies, Variety Cookies Gift Packs, biscuits and baked snacks. We have created more than 30 delicious gourmet cookie varieties in many different sizes to cater specifically to your customers needs. You can visit our website for find our list of delicious products and ONLINE ORDER system, Please visit our Website  www.zayabakes.com 
+ We can guarantee that we never compromised on our quality standards and it is one of the best in the market at present. 
+How we ensure food safety 
+•	The quality and safety of our products is our top Priority
+•	We follow rigorous procurement to ensure we select safe, high quality & healthy raw materials. 
+•	Our facility is designed to ensure we prepare our products at high quality with safety standards. This includes Preventing foreign bodies from entering products, Enabling management of allergens and pests including clean and safe water supply air filtration for any materials coming into contact with food, Caring that the material equipment and manufacturing environment are all designed to produce safe products at appropriate temperature
+For more information on our Distributer or wholesale services, please contact care.ind@zayabakes.com or call us +91 995 834 4409
+ 
+
